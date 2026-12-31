@@ -1,0 +1,10 @@
+.env
+.streamlit/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+data/chroma_db/
+data/uploads/*
+!data/uploads/sample.pdf
+.vscode/
