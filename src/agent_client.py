@@ -49,8 +49,8 @@ async def run_agent_query(user_query: str) -> str:
     server_params = StdioServerParameters(
         command=sys.executable,
         args=[MCP_SERVER_PATH],
+        env=os.environ.copy(),
     )
-
     async with stdio_client(server_params) as (read, write):
         async with ClientSession(read, write) as session:
             await session.initialize()
